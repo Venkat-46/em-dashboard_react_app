@@ -1,70 +1,162 @@
-# Getting Started with Create React App
+## Employee Management Dashboard – React.js
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+# Project Overview
 
-## Available Scripts
+This project is a React.js Employee Management Dashboard that allows users to manage employee records through a clean and modern user interface.
 
-In the project directory, you can run:
+-> The application includes:
 
-### `npm start`
+    A Login system (mock authentication)
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+    A protected Dashboard
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+    Employee CRUD operations (Add, Edit, Delete)
 
-### `npm test`
+    Search and combined filtering
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+    Employee status management (Active/Inactive)
 
-### `npm run build`
+    Profile image upload with preview
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+    Printable employee list
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+    The project follows component-based architecture, uses React Router for navigation, and communicates with a backend API to manage employee data.
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+    Authentication (How Login Works)
 
-### `npm run eject`
+    The application uses mock authentication.
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+    Valid credentials are hardcoded:
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+    Username: admin
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+    Password: admin
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+    On successful login:
 
-## Learn More
+    A flag (auth=true) is stored in localStorage
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+    User is redirected to the Dashboard
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+    If credentials are invalid:
 
-### Code Splitting
+    An error alert is shown
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Protected Routes:
 
-### Analyzing the Bundle Size
+    Dashboard access is restricted
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+    If auth is not found in localStorage, the user is redirected to the Login page
 
-### Making a Progressive Web App
+    This approach is sufficient for frontend assignments and demonstrates route protection logic.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+# Tech Stack Used
+Frontend:
 
-### Advanced Configuration
+    React.js (Functional Components & Hooks)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+    JavaScript (ES6+)
 
-### Deployment
+    React Router DOM (Routing & Protected Routes)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+    CSS (Plain CSS, component-scoped)
 
-### `npm run build` fails to minify
+    CSS Flexbox (Layout)
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+    Backend / Data
+
+    JSON Server / REST API
+
+    API Endpoint:
+
+    http://localhost:8000/employees
+
+    Storage
+
+    Local Storage (Authentication state)
+
+
+# Steps to Run the Project Locally
+1. Clone the Repository
+git clone <your-github-repo-url>
+cd employee-management-dashboard
+
+2. Install Dependencies
+npm install
+
+3. Start JSON Server (Backend API)
+
+Ensure you have json-server installed:
+
+npm install -g json-server
+
+# Run the server:
+
+json-server --watch db.json --port 8000
+
+# Start React App By Using Below Command
+
+npm start
+
+
+Open in browser:
+
+http://localhost:3000
+
+# Features Implemented
+
+1. Login & Logout
+
+2. Protected Dashboard
+
+3. Employee Summary (Total / Active / Inactive)
+
+4. Add / Edit Employee (Reusable Form)
+
+5. Image Upload with Preview
+
+6. Delete with Confirmation
+
+7. Active/Inactive Toggle
+
+8. Search by Name
+
+9. Combined Filters (Gender + Status)
+
+10. Print Employee List
+
+11. Responsive UI
+
+12. Empty & Loading States
+
+# UI / UX Design Decisions
+
+Component-level CSS for better maintainability
+
+Flexbox-based layouts for responsiveness
+
+Gradient cards and buttons for modern UI
+
+Readable typography and spacing
+
+Minimal dependencies (no UI libraries)
+
+# Assumptions & Design Decisions
+
+Authentication is mocked (no real backend auth)
+
+Employee ID is managed by the backend (JSON Server)
+
+Images are stored as URLs or base64 strings
+
+State list is static (can be replaced with API later)
+
+Printing uses browser’s native print functionality
+
+Focus is on frontend architecture and UX
+
+
+# Author
+
+Venkatesh Boddupally
+React.js | Java | Full Stack Developer

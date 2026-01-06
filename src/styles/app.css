@@ -1,0 +1,28 @@
+body { margin: 0; font-family: "Segoe UI"; background: #f4f6f9; }
+
+.gradient { background: linear-gradient(135deg, #667eea, #764ba2); }
+.center { display: flex; justify-content: center; align-items: center; height: 100vh; }
+
+.card {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 15px 30px rgba(0,0,0,.15);
+}
+
+.flex { display: flex; gap: 15px; margin: 15px 0; }
+
+.box {
+  flex: 1;
+  padding: 15px;
+  color: white;
+  border-radius: 10px;
+  text-align: center;
+}
+.total { background: #6c5ce7; }
+.active { background: #00b894; }
+.inactive { background: #d63031; }
+
+.avatar { width: 40px; border-radius: 50%; }
+.preview { width: 80px; margin-top: 10px; }
+button { padding: 8px 12px; margin: 2px; cursor: pointer; }

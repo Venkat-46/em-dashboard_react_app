@@ -1,0 +1,76 @@
+/* Page Layout */
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #6c5ce7, #341f97);
+}
+
+/* Login Card */
+.login-card {
+  background: #ffffff;
+  width: 360px;
+  padding: 32px 28px;
+  border-radius: 16px;
+  box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Title */
+.login-card h2 {
+  text-align: center;
+  font-size: 22px;
+  color: #341f97;
+  margin-bottom: 10px;
+}
+
+/* Inputs */
+.login-card input {
+  padding: 12px 14px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.2s ease;
+}
+
+/* Input Focus */
+.login-card input:focus {
+  outline: none;
+  border-color: #6c5ce7;
+  box-shadow: 0 0 0 2px rgba(108, 92, 231, 0.25);
+}
+
+/* Button */
+.login-card button {
+  margin-top: 10px;
+  padding: 12px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #6c5ce7, #341f97);
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+/* Button Hover */
+.login-card button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 18px rgba(108, 92, 231, 0.4);
+}
+
+/* Button Active */
+.login-card button:active {
+  transform: scale(0.97);
+}
+
+/* Responsive */
+@media (max-width: 420px) {
+  .login-card {
+    width: 90%;
+  }
+}

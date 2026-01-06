@@ -1,0 +1,41 @@
+{
+  "employees": [
+    {
+      "id": "4",
+      "profile_image": "https://media.istockphoto.com/id/1495088043/vector/user-profile-icon-avatar-or-person-icon-profile-picture-portrait-symbol-default-portrait.jpg?s=1024x1024&w=is&k=20&c=oGqYHhfkz_ifeE6-dID6aM7bLz38C6vQTy1YcbgZfx8=",
+      "name": "James Williams",
+      "gender": "male",
+      "dob": "1990-05-15",
+      "state": "California",
+      "acitive": true,
+      "active": true
+    },
+    {
+      "id": "4797",
+      "name": "venkatesh",
+      "gender": "male",
+      "dob": "2026-01-04",
+      "profile_image": "https://media.istockphoto.com/id/1495088043/vector/user-profile-icon-avatar-or-person-icon-profile-picture-portrait-symbol-default-portrait.jpg?s=1024x1024&w=is&k=20&c=oGqYHhfkz_ifeE6-dID6aM7bLz38C6vQTy1YcbgZfx8=",
+      "active": true,
+      "state": "Washington"
+    },
+    {
+      "id": "9faa",
+      "name": "kitty",
+      "gender": "male",
+      "dob": "2026-01-07",
+      "state": "California",
+      "active": true,
+      "profile_image": "https://media.istockphoto.com/id/1495088043/vector/user-profile-icon-avatar-or-person-icon-profile-picture-portrait-symbol-default-portrait.jpg?s=1024x1024&w=is&k=20&c=oGqYHhfkz_ifeE6-dID6aM7bLz38C6vQTy1YcbgZfx8="
+    },
+    {
+      "id": "d818",
+      "name": "dhoni",
+      "gender": "male",
+      "dob": "2026-01-11",
+      "state": "Texas",
+      "active": true,
+      "profile_image": "https://media.istockphoto.com/id/1495088043/vector/user-profile-icon-avatar-or-person-icon-profile-picture-portrait-symbol-default-portrait.jpg?s=1024x1024&w=is&k=20&c=oGqYHhfkz_ifeE6-dID6aM7bLz38C6vQTy1YcbgZfx8="
+    }
+  ]
+}
